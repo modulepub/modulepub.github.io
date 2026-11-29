@@ -56,13 +56,13 @@ const flow = [
 
       <div class="lp-shell lp-hero__inner">
         <div class="lp-hero__copy">
-          <div class="lp-kicker lp-kicker--warm"><span />HUMAN COMMUNITY · GC</div>
+          <div class="lp-kicker lp-kicker--warm"><span />GENERAL CONSENSUS · GC</div>
           <h1 class="lp-title">
             Bring capital<br>
             <span class="lp-title--warm">back to people.</span>
           </h1>
           <p class="lp-lead">
-            The GC human community protocol asks a harder question than “how do we raise money?”:
+            The General Consensus protocol asks a harder question than “how do we raise money?”:
             when capital, labour and governance sit on one ledger, can wealth continue to flow toward
             people and public life after it has been created?
           </p>
@@ -103,7 +103,7 @@ const flow = [
     <div class="lp-rail lp-rail--warm" aria-hidden="true">
       <div class="lp-rail__track">
         <template v-for="n in 2" :key="n">
-          <span v-for="word in ['GC', 'HUMAN COMMUNITY', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE', 'TRANSPARENT LEDGER', 'ONE PERSON ONE VOTE']" :key="word + n">
+          <span v-for="word in ['GC', 'GENERAL CONSENSUS', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE', 'TRANSPARENT LEDGER', 'ONE PERSON ONE VOTE']" :key="word + n">
             {{ word }} <i />
           </span>
         </template>
@@ -192,7 +192,7 @@ const flow = [
           <strong>a destination written into governance before the money arrives</strong>.
         </p>
         <div class="lp-quote__by">
-          <span>GC human community protocol</span>
+          <span>General Consensus protocol</span>
           <span>Transparent rules · verifiable returns · local opportunity</span>
         </div>
       </div>

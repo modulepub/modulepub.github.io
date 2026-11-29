@@ -15,7 +15,7 @@ export const zhHantNavbar = defineNavbarConfig([
     activeMatch: '^/zh-Hant/models/',
   },
   {
-    text: '人類社區',
+    text: '通用共識',
     icon: 'icon-park-outline:people',
     link: '/zh-Hant/community/',
     activeMatch: '^/zh-Hant/community/',

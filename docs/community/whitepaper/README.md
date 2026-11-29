@@ -1,9 +1,9 @@
 ---
 title: 白皮书：把资本带回人身边
-description: GC 人类社区共识标准的机制导读：固定供应、股本池、质押分红、担保、治理、创业成功与公益远景。
+description: GC 通用共识标准的机制导读：固定供应、股本池、质押分红、担保、治理、创业成功与公益远景。
 ---
 
-<div class="doc-eyebrow">WHITEPAPER · GC HUMAN COMMUNITY</div>
+<div class="doc-eyebrow">WHITEPAPER · GENERAL CONSENSUS</div>
 
 <p class="doc-lead">
   这不是一份“如何让人暴富”的白皮书，而是一份关于<strong>资本如何进入社区、如何退出、退出之后留下什么</strong>的制度设计。

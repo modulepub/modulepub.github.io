@@ -15,13 +15,13 @@ const principles = [
 
       <div class="lp-shell">
         <div class="lp-hero__copy">
-          <div class="lp-kicker"><span />OPEN SOURCE · HUMAN COMMUNITY</div>
+          <div class="lp-kicker"><span />OPEN SOURCE · GENERAL CONSENSUS</div>
           <h1 class="lp-title">
             Build with <span>AI.</span><br>
             Create for <span class="lp-title--warm">people.</span>
           </h1>
           <p class="lp-lead">
-            An AI-native engineering framework on one side, a human community protocol on the other.
+            An AI-native engineering framework on one side, the General Consensus protocol on the other.
             We use maintainable code to carry value that can be governed, verified and shared.
           </p>
           <div class="lp-actions">
@@ -29,7 +29,7 @@ const principles = [
               Explore the AI framework <span>↗</span>
             </a>
             <a class="lp-btn lp-btn--ghost" href="/en/community/">
-              Enter the human community <span>↗</span>
+              Enter General Consensus <span>↗</span>
             </a>
           </div>
           <div class="lp-stats">
@@ -44,7 +44,7 @@ const principles = [
     <div class="lp-rail" aria-hidden="true">
       <div class="lp-rail__track">
         <template v-for="n in 2" :key="n">
-          <span v-for="word in ['CONTRACT FIRST', 'MODULAR MONOLITH', 'AI-NATIVE', 'HUMAN COMMUNITY', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE']" :key="word + n">
+          <span v-for="word in ['CONTRACT FIRST', 'MODULAR MONOLITH', 'AI-NATIVE', 'GENERAL CONSENSUS', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE']" :key="word + n">
             {{ word }} <i />
           </span>
         </template>
@@ -81,10 +81,10 @@ const principles = [
 
           <a class="lp-card en-home-card en-home-card--warm" href="/en/community/">
             <span class="lp-card__no">02</span>
-            <span class="en-home-card__tag">HUMAN COMMUNITY · GC</span>
+            <span class="en-home-card__tag">GENERAL CONSENSUS · GC</span>
             <h3>A community built around people</h3>
             <p>
-              Use the GC human community protocol as a working example: a whitepaper that defines the rules,
+              Use the General Consensus protocol as a working example: a whitepaper that defines the rules,
               star projects that test them, and capital that returns to people and public goods.
             </p>
             <ul>
@@ -125,12 +125,12 @@ const principles = [
             <h2>Start with the framework.<br>Then read the rules of value.</h2>
             <p class="en-home-cta__text">
               The English edition includes the core framework reference, the multi-end platform overview,
-              and a complete guide to the human community protocol.
+              and a complete guide to the General Consensus protocol.
             </p>
           </div>
           <div class="lp-cta__actions">
             <a class="lp-btn lp-btn--primary" href="/en/ai/">AI framework <span>↗</span></a>
-            <a class="lp-btn lp-btn--ghost" href="/en/community/">Human community <span>→</span></a>
+            <a class="lp-btn lp-btn--ghost" href="/en/community/">General Consensus <span>→</span></a>
           </div>
         </div>
       </div>

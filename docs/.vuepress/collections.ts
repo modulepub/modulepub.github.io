@@ -43,7 +43,7 @@ const communitySidebar = [
     text: '总览',
     collapsed: false,
     items: [
-      { text: '人类社区项目', link: '/community/' },
+      { text: '通用共识项目', link: '/community/' },
     ],
   },
   {
@@ -77,7 +77,7 @@ const aiConfig = defineCollection({
 const communityConfig = defineCollection({
   type: 'doc',
   dir: 'community',
-  title: '人类社区项目',
+  title: '通用共识项目',
   linkPrefix: '/community',
   sidebar: communitySidebar,
 })
@@ -224,14 +224,14 @@ const enAiConfig = defineCollection({
 const enCommunityConfig = defineCollection({
   type: 'doc',
   dir: 'community',
-  title: 'Human Community',
+  title: 'General Consensus',
   linkPrefix: '/community',
   sidebar: [
     {
       text: 'English Edition',
       collapsed: false,
       items: [
-        { text: 'Human community guide', link: '/en/community/guide/' },
+        { text: 'General Consensus guide', link: '/en/community/guide/' },
       ],
     },
   ],

@@ -21,7 +21,7 @@ export const zhNavbar = defineNavbarConfig([
     activeMatch: '^/models/',
   },
   {
-    text: '人类社区',
+    text: '通用共识',
     icon: 'icon-park-outline:people',
     link: '/community/',
     activeMatch: '^/community/',
@@ -55,7 +55,7 @@ export const enNavbar = defineNavbarConfig([
     activeMatch: '^/en/models/',
   },
   {
-    text: 'Human Community',
+    text: 'General Consensus',
     icon: 'icon-park-outline:people',
     link: '/en/community/',
     activeMatch: '^/en/community/',

@@ -40,7 +40,7 @@ const communitySidebar = [
   {
     text: '總覽',
     collapsed: false,
-    items: [{ text: '人類社區項目', link: '/zh-Hant/community/' }],
+    items: [{ text: '通用共識項目', link: '/zh-Hant/community/' }],
   },
   {
     text: '白皮書',
@@ -99,7 +99,7 @@ const aiConfig = defineCollection({
 const communityConfig = defineCollection({
   type: 'doc',
   dir: 'community',
-  title: '人類社區項目',
+  title: '通用共識項目',
   linkPrefix: '/community',
   sidebar: communitySidebar,
 })

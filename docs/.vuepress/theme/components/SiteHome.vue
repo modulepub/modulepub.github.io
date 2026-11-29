@@ -70,7 +70,7 @@ onBeforeUnmount(() => observer?.disconnect())
         <div class="sh-hero__copy">
           <div class="sh-kicker">
             <span class="sh-kicker__dot" />
-            OPEN SOURCE · HUMAN COMMUNITY
+            OPEN SOURCE · GENERAL CONSENSUS
           </div>
 
           <h1 class="sh-hero__title">
@@ -89,7 +89,7 @@ onBeforeUnmount(() => observer?.disconnect())
               <span class="sh-btn__arrow" aria-hidden="true">↗</span>
             </a>
             <a class="sh-btn sh-btn--ghost" href="/community/">
-              进入人类社区
+              进入通用共识
               <span class="sh-btn__arrow" aria-hidden="true">↗</span>
             </a>
           </div>
@@ -248,13 +248,13 @@ onBeforeUnmount(() => observer?.disconnect())
             <div class="sh-path__noise" aria-hidden="true" />
             <div class="sh-path__top">
               <span class="sh-path__index">02</span>
-              <span class="sh-path__tag">HUMAN COMMUNITY · GC</span>
+              <span class="sh-path__tag">GENERAL CONSENSUS · GC</span>
             </div>
 
             <div class="sh-path__body">
-              <h3>人类社区项目</h3>
+              <h3>通用共识项目</h3>
               <p class="sh-path__lede">
-                以 GC 人类社区共识标准为样本：用白皮书定义规则，用明星项目验证路径，
+                以 GC 通用共识标准为样本：用白皮书定义规则，用明星项目验证路径，
                 让资本在透明账本中流向人、流向公共品。
               </p>
 
@@ -282,7 +282,8 @@ onBeforeUnmount(() => observer?.disconnect())
               <circle cx="196" cy="112" r="52" stroke="#2EE6C5" stroke-opacity=".35" />
               <circle cx="196" cy="112" r="24" fill="#08141C" stroke="#FFC46B" stroke-opacity=".6" />
               <text x="196" y="109" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FFD79A" letter-spacing="1.5">GC</text>
-              <text x="196" y="121" text-anchor="middle" font-family="ui-monospace, monospace" font-size="5.5" fill="#A9C8D5" letter-spacing="1">HUMAN COMMUNITY</text>
+              <text x="196" y="117" text-anchor="middle" font-family="ui-monospace, monospace" font-size="4.6" fill="#A9C8D5" letter-spacing="0.4">GENERAL</text>
+              <text x="196" y="123" text-anchor="middle" font-family="ui-monospace, monospace" font-size="4.6" fill="#A9C8D5" letter-spacing="0.4">CONSENSUS</text>
               <g fill="#2EE6C5">
                 <circle cx="196" cy="34" r="4" />
                 <circle cx="274" cy="83" r="4" />
@@ -367,7 +368,7 @@ onBeforeUnmount(() => observer?.disconnect())
         </p>
         <div class="sh-closing__actions">
           <a href="/ai/" class="sh-text-link">AI 编程框架 <span>↗</span></a>
-          <a href="/community/" class="sh-text-link">人类社区项目 <span>↗</span></a>
+          <a href="/community/" class="sh-text-link">通用共识项目 <span>↗</span></a>
         </div>
       </div>
     </section>

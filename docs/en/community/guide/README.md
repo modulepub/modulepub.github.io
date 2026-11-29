@@ -1,9 +1,9 @@
 ---
-title: Human Community Guide
+title: General Consensus Guide
 description: "An English guide to GC: the whitepaper, star projects, capital for good, public good and rebuilding value."
 ---
 
-<div class="doc-eyebrow">HUMAN COMMUNITY · ENGLISH EDITION</div>
+<div class="doc-eyebrow">GENERAL CONSENSUS · ENGLISH EDITION</div>
 
 <p class="doc-lead">
   GC is an attempt to put capital, labour, governance and public benefit on one accountable ledger.
@@ -223,7 +223,7 @@ capital concentrates
 
 The problem is not capital itself. It is **capital without a circulation constraint**.
 
-### The near-term task of a human community
+### The near-term task of General Consensus
 
 Use capital to ignite projects, create real value, redistribute it, and inject new demand, jobs and supply chains into the market economy. Let people who work hard reach stability — income, skills, housing, health, education and a chance to try again. Let capital providers receive real services and reasonable returns, not only asset appreciation. Avoid the polarization that turns one society into two.
 

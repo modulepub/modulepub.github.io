@@ -56,13 +56,13 @@ const flow = [
 
       <div class="lp-shell lp-hero__inner">
         <div class="lp-hero__copy">
-          <div class="lp-kicker lp-kicker--warm"><span />人类社区项目 · GC</div>
+          <div class="lp-kicker lp-kicker--warm"><span />通用共识项目 · GC</div>
           <h1 class="lp-title">
             让资本回到<br>
             <span class="lp-title--warm">人身边。</span>
           </h1>
           <p class="lp-lead">
-            GC 人类社区共识标准，试图回答一个比“如何融资”更难的问题：
+            GC 通用共识标准，试图回答一个比“如何融资”更难的问题：
             当资本、劳动与治理放在同一张账本上，财富能否在创造之后，继续流向公共生活？
           </p>
           <div class="lp-actions">
@@ -102,7 +102,7 @@ const flow = [
     <div class="lp-rail lp-rail--warm" aria-hidden="true">
       <div class="lp-rail__track">
         <template v-for="n in 2" :key="n">
-          <span v-for="word in ['GC', 'HUMAN COMMUNITY', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE', 'TRANSPARENT LEDGER', 'ONE PERSON ONE VOTE']" :key="word + n">
+          <span v-for="word in ['GC', 'GENERAL CONSENSUS', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE', 'TRANSPARENT LEDGER', 'ONE PERSON ONE VOTE']" :key="word + n">
             {{ word }} <i />
           </span>
         </template>
@@ -187,7 +187,7 @@ const flow = [
           当规则允许人参与、允许账本被核对，善意才不必依赖某个人的品格。
         </p>
         <div class="lp-quote__by">
-          <span>GC 人类社区共识标准</span>
+          <span>GC 通用共识标准</span>
           <span>规则透明 · 收益可核 · 机会贴近本地</span>
         </div>
       </div>

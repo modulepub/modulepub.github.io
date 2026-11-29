@@ -1,9 +1,9 @@
 ---
 title: 白皮書：把資本帶回人身邊
-description: GC 人類社區共識標準的機制導讀：固定供應、股本池、質押分紅、擔保、治理、創業成功與公益遠景。
+description: GC 通用共識標準的機制導讀：固定供應、股本池、質押分紅、擔保、治理、創業成功與公益遠景。
 ---
 
-<div class="doc-eyebrow">WHITEPAPER · GC HUMAN COMMUNITY</div>
+<div class="doc-eyebrow">WHITEPAPER · GENERAL CONSENSUS</div>
 
 <p class="doc-lead">
   這不是一份“如何讓人暴富”的白皮書，而是一份關於<strong>資本如何進入社區、如何退出、退出之後留下什麼</strong>的制度設計。

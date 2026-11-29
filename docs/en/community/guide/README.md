@@ -1,32 +1,32 @@
 ---
 title: Human Community Guide
-description: "An English guide to GCC: the whitepaper, star projects, capital for good, public good and rebuilding value."
+description: "An English guide to GC: the whitepaper, star projects, capital for good, public good and rebuilding value."
 ---
 
 <div class="doc-eyebrow">HUMAN COMMUNITY · ENGLISH EDITION</div>
 
 <p class="doc-lead">
-  GCC is an attempt to put capital, labour, governance and public benefit on one accountable ledger.
+  GC is an attempt to put capital, labour, governance and public benefit on one accountable ledger.
   This guide summarizes the mechanism, the project models and the direction of value after venture success.
   It is a mechanism overview, not investment advice, a securities offering or a promise of return.
 </p>
 
 <div class="doc-metrics">
-  <div class="doc-metric"><strong>200M</strong><span>fixed GCC supply</span></div>
+  <div class="doc-metric"><strong>200M</strong><span>fixed GC supply</span></div>
   <div class="doc-metric"><strong>1/3</strong><span>profit to the equity pool</span></div>
   <div class="doc-metric"><strong>2/3</strong><span>stake-weighted dividends</span></div>
   <div class="doc-metric"><strong>1:1</strong><span>public-good phase: one KYC, one vote</span></div>
 </div>
 
 ::: warning Read the boundary first
-GCC rules are governed by the on-chain contracts and the full Chinese whitepaper. This English edition is a guide, not the legal or technical source of truth. Confirm local laws, contract addresses and your own risk capacity before participating.
+GC rules are governed by the on-chain contracts and the full Chinese whitepaper. This English edition is a guide, not the legal or technical source of truth. Confirm local laws, contract addresses and your own risk capacity before participating.
 :::
 
 ## Whitepaper
 
-### What GCC is
+### What GC is
 
-GCC (General Consensus Coin) is a TRC20 community token with a fixed supply of **200,000,000**. It is issued into the exchange contract; participants obtain it by paying USDT at the mechanism price. The mechanism price starts at **1 USDT per GCC** and only moves upward. There is no private market and no secondary order book between holders.
+GC (General Consensus Coin) is a TRC20 community token with a fixed supply of **200,000,000**. It is issued into the exchange contract; participants obtain it by paying USDT at the mechanism price. The mechanism price starts at **1 USDT per GC** and only moves upward. There is no private market and no secondary order book between holders.
 
 “Only moves upward” describes the contract’s pricing function. It is not a promise that a holder can exit at a higher price, and it is not investment advice.
 
@@ -34,7 +34,7 @@ GCC (General Consensus Coin) is a TRC20 community token with a fixed supply of *
 
 | Role | Responsibility |
 | --- | --- |
-| Holder | Deposits USDT, stakes GCC, receives dividends, votes |
+| Holder | Deposits USDT, stakes GC, receives dividends, votes |
 | Agent company | Operates local community projects and injects net profit |
 | Guarantor | Locks a guarantee price and shares the downside |
 | Community project | Uses borrowed capital and produces real returns |
@@ -43,7 +43,7 @@ GCC (General Consensus Coin) is a TRC20 community token with a fixed supply of *
 ### Capital flow
 
 ```text
-Holder deposits USDT → GCC leaves inventory → USDT enters equity pool
+Holder deposits USDT → GC leaves inventory → USDT enters equity pool
         ↓
 Agent requests an equity loan → eligible stakers vote → capital enters projects
         ↓
@@ -75,8 +75,8 @@ coefficient:
 The current on-chain special votes are bankruptcy, venture success, terminating the agent, and equity borrowing. Eligibility is based on stake, not wallet balance:
 
 - the unlock time is later than the vote deadline;
-- the address has at least **1 GCC** staked under that condition;
-- one address has one vote, whether it stakes 1 GCC or 1,000,000;
+- the address has at least **1 GC** staked under that condition;
+- one address has one vote, whether it stakes 1 GC or 1,000,000;
 - the product interface additionally requires KYC; the contract itself does not read KYC.
 
 Each vote lasts **7 days**; the same type has a 7-day cooldown after closing.
@@ -88,14 +88,14 @@ Conditions:
 1. the equity pool reaches **200,000,000 USDT**;
 2. a 7-day vote passes with more yes than no;
 3. the pool is still full at close;
-4. GCC still exists outside the contract.
+4. GC still exists outside the contract.
 
 Execution:
 
-- the entire equity pool is distributed to GCC holders in proportion to holdings;
-- holdings are frozen at settlement: wallet GCC, own staked GCC, own sell-order-locked GCC; inventory does not count;
+- the entire equity pool is distributed to GC holders in proportion to holdings;
+- holdings are frozen at settlement: wallet GC, own staked GC, own sell-order-locked GC; inventory does not count;
 - all guarantors are cleared and their guarantee prices returned;
-- holders claim their gift afterward; transferring GCC later does not change it.
+- holders claim their gift afterward; transferring GC later does not change it.
 
 This is not an IPO, a share buyback or a guarantee that venture success will happen.
 

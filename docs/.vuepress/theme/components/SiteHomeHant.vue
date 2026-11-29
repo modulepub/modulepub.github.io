@@ -9,7 +9,7 @@ const ticker = [
   'MODULAR MONOLITH',
   'AI-NATIVE',
   'MQ-RPC',
-  'GCC · 200M FIXED',
+  'GC · 200M FIXED',
   'CAPITAL FOR GOOD',
   'PUBLIC GOOD',
   'REBUILD VALUE',
@@ -105,7 +105,7 @@ onBeforeUnmount(() => observer?.disconnect())
             </div>
             <div class="sh-meta">
               <strong>200<span>M</span></strong>
-              <span>GCC 固定總量</span>
+              <span>GC 固定總量</span>
             </div>
           </div>
         </div>
@@ -248,13 +248,13 @@ onBeforeUnmount(() => observer?.disconnect())
             <div class="sh-path__noise" aria-hidden="true" />
             <div class="sh-path__top">
               <span class="sh-path__index">02</span>
-              <span class="sh-path__tag">HUMAN COMMUNITY · GCC</span>
+              <span class="sh-path__tag">HUMAN COMMUNITY · GC</span>
             </div>
 
             <div class="sh-path__body">
               <h3>人類社區項目</h3>
               <p class="sh-path__lede">
-                以 GCC 人類社區共識標準為樣本：用白皮書定義規則，用明星項目驗證路徑，
+                以 GC 人類社區共識標準為樣本：用白皮書定義規則，用明星項目驗證路徑，
                 讓資本在透明賬本中流向人、流向公共品。
               </p>
 
@@ -281,7 +281,7 @@ onBeforeUnmount(() => observer?.disconnect())
               <circle cx="196" cy="112" r="78" stroke="#FFC46B" stroke-opacity=".25" stroke-dasharray="2 7" />
               <circle cx="196" cy="112" r="52" stroke="#2EE6C5" stroke-opacity=".35" />
               <circle cx="196" cy="112" r="24" fill="#08141C" stroke="#FFC46B" stroke-opacity=".6" />
-              <text x="196" y="109" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FFD79A" letter-spacing="1.5">GCC</text>
+              <text x="196" y="109" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FFD79A" letter-spacing="1.5">GC</text>
               <text x="196" y="121" text-anchor="middle" font-family="ui-monospace, monospace" font-size="5.5" fill="#A9C8D5" letter-spacing="1">HUMAN COMMUNITY</text>
               <g fill="#2EE6C5">
                 <circle cx="196" cy="34" r="4" />
@@ -347,7 +347,7 @@ onBeforeUnmount(() => observer?.disconnect())
           </a>
           <a href="/zh-Hant/community/whitepaper/" class="sh-route__step">
             <span>03</span>
-            <strong>讀懂 GCC</strong>
+            <strong>讀懂 GC</strong>
             <small>20 min · 機制與邊界</small>
           </a>
         </div>

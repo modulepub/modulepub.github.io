@@ -35,7 +35,7 @@ const principles = [
           <div class="lp-stats">
             <div class="lp-stat"><strong>02</strong><span>content pillars</span></div>
             <div class="lp-stat"><strong>16<span>+</span></strong><span>backend modules</span></div>
-            <div class="lp-stat"><strong>200<span>M</span></strong><span>fixed GCC supply</span></div>
+            <div class="lp-stat"><strong>200<span>M</span></strong><span>fixed GC supply</span></div>
           </div>
         </div>
       </div>
@@ -81,10 +81,10 @@ const principles = [
 
           <a class="lp-card en-home-card en-home-card--warm" href="/en/community/">
             <span class="lp-card__no">02</span>
-            <span class="en-home-card__tag">HUMAN COMMUNITY · GCC</span>
+            <span class="en-home-card__tag">HUMAN COMMUNITY · GC</span>
             <h3>A community built around people</h3>
             <p>
-              Use the GCC human community protocol as a working example: a whitepaper that defines the rules,
+              Use the GC human community protocol as a working example: a whitepaper that defines the rules,
               star projects that test them, and capital that returns to people and public goods.
             </p>
             <ul>

@@ -56,13 +56,13 @@ const flow = [
 
       <div class="lp-shell lp-hero__inner">
         <div class="lp-hero__copy">
-          <div class="lp-kicker lp-kicker--warm"><span />人類社區項目 · GCC</div>
+          <div class="lp-kicker lp-kicker--warm"><span />人類社區項目 · GC</div>
           <h1 class="lp-title">
             讓資本回到<br>
             <span class="lp-title--warm">人身邊。</span>
           </h1>
           <p class="lp-lead">
-            GCC 人類社區共識標準，試圖回答一個比“如何融資”更難的問題：
+            GC 人類社區共識標準，試圖回答一個比“如何融資”更難的問題：
             當資本、勞動與治理放在同一張賬本上，財富能否在創造之後，繼續流向公共生活？
           </p>
           <div class="lp-actions">
@@ -74,7 +74,7 @@ const flow = [
             </a>
           </div>
           <div class="lp-stats">
-            <div class="lp-stat"><strong>200<span>M</span></strong><span>GCC 固定總量</span></div>
+            <div class="lp-stat"><strong>200<span>M</span></strong><span>GC 固定總量</span></div>
             <div class="lp-stat"><strong>1/3</strong><span>利潤補入股本池</span></div>
             <div class="lp-stat"><strong>2/3</strong><span>按質押票權分紅</span></div>
             <div class="lp-stat"><strong>1:1</strong><span>公益期 KYC 一人一票</span></div>
@@ -87,7 +87,7 @@ const flow = [
             <div class="lp-seal__ring lp-seal__ring--two"><span>PUBLIC GOOD</span><i /></div>
             <div class="lp-seal__ring lp-seal__ring--three"><span>CAPITAL</span><i /></div>
             <div class="lp-seal__core">
-              <span class="lp-seal__label">GCC</span>
+              <span class="lp-seal__label">GC</span>
               <strong>200,000,000</strong>
               <small>GENERAL CONSENSUS COIN</small>
             </div>
@@ -102,7 +102,7 @@ const flow = [
     <div class="lp-rail lp-rail--warm" aria-hidden="true">
       <div class="lp-rail__track">
         <template v-for="n in 2" :key="n">
-          <span v-for="word in ['GCC', 'HUMAN COMMUNITY', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE', 'TRANSPARENT LEDGER', 'ONE PERSON ONE VOTE']" :key="word + n">
+          <span v-for="word in ['GC', 'HUMAN COMMUNITY', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE', 'TRANSPARENT LEDGER', 'ONE PERSON ONE VOTE']" :key="word + n">
             {{ word }} <i />
           </span>
         </template>
@@ -129,7 +129,7 @@ const flow = [
             class="lp-chapter"
             :class="{ 'lp-chapter--featured': chapter.featured }"
           >
-            <span v-if="chapter.featured" class="lp-chapter__watermark" aria-hidden="true">GCC</span>
+            <span v-if="chapter.featured" class="lp-chapter__watermark" aria-hidden="true">GC</span>
             <div class="lp-chapter__top">
               <span class="lp-chapter__no">{{ chapter.no }}</span>
               <span class="lp-chapter__line" />
@@ -173,7 +173,7 @@ const flow = [
           <span>注</span>
           <p>
             本站內容用於機制研究與產品説明，不構成投資建議、證券發行或收益承諾。
-            GCC 相關規則以鏈上合約和完整白皮書為準；參與前請確認當地法律法規與自身風險承受能力。
+            GC 相關規則以鏈上合約和完整白皮書為準；參與前請確認當地法律法規與自身風險承受能力。
           </p>
         </div>
       </div>
@@ -187,7 +187,7 @@ const flow = [
           當規則允許人蔘與、允許賬本被核對，善意才不必依賴某個人的品格。
         </p>
         <div class="lp-quote__by">
-          <span>GCC 人類社區共識標準</span>
+          <span>GC 人類社區共識標準</span>
           <span>規則透明 · 收益可核 · 機會貼近本地</span>
         </div>
       </div>

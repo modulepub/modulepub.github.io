@@ -56,13 +56,13 @@ const flow = [
 
       <div class="lp-shell lp-hero__inner">
         <div class="lp-hero__copy">
-          <div class="lp-kicker lp-kicker--warm"><span />HUMAN COMMUNITY · GCC</div>
+          <div class="lp-kicker lp-kicker--warm"><span />HUMAN COMMUNITY · GC</div>
           <h1 class="lp-title">
             Bring capital<br>
             <span class="lp-title--warm">back to people.</span>
           </h1>
           <p class="lp-lead">
-            The GCC human community protocol asks a harder question than “how do we raise money?”:
+            The GC human community protocol asks a harder question than “how do we raise money?”:
             when capital, labour and governance sit on one ledger, can wealth continue to flow toward
             people and public life after it has been created?
           </p>
@@ -75,7 +75,7 @@ const flow = [
             </a>
           </div>
           <div class="lp-stats en-community-stats">
-            <div class="lp-stat"><strong>200<span>M</span></strong><span>fixed GCC supply</span></div>
+            <div class="lp-stat"><strong>200<span>M</span></strong><span>fixed GC supply</span></div>
             <div class="lp-stat"><strong>1/3</strong><span>profit to equity pool</span></div>
             <div class="lp-stat"><strong>2/3</strong><span>stake-weighted dividends</span></div>
             <div class="lp-stat"><strong>1:1</strong><span>public-good phase: one KYC, one vote</span></div>
@@ -88,7 +88,7 @@ const flow = [
             <div class="lp-seal__ring lp-seal__ring--two"><span>PUBLIC GOOD</span><i /></div>
             <div class="lp-seal__ring lp-seal__ring--three"><span>CAPITAL</span><i /></div>
             <div class="lp-seal__core">
-              <span class="lp-seal__label">GCC</span>
+              <span class="lp-seal__label">GC</span>
               <strong>200,000,000</strong>
               <small>GENERAL CONSENSUS COIN</small>
             </div>
@@ -103,7 +103,7 @@ const flow = [
     <div class="lp-rail lp-rail--warm" aria-hidden="true">
       <div class="lp-rail__track">
         <template v-for="n in 2" :key="n">
-          <span v-for="word in ['GCC', 'HUMAN COMMUNITY', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE', 'TRANSPARENT LEDGER', 'ONE PERSON ONE VOTE']" :key="word + n">
+          <span v-for="word in ['GC', 'HUMAN COMMUNITY', 'CAPITAL FOR GOOD', 'PUBLIC GOOD', 'REBUILD VALUE', 'TRANSPARENT LEDGER', 'ONE PERSON ONE VOTE']" :key="word + n">
             {{ word }} <i />
           </span>
         </template>
@@ -131,7 +131,7 @@ const flow = [
             class="lp-chapter"
             :class="{ 'lp-chapter--featured': chapter.featured }"
           >
-            <span v-if="chapter.featured" class="lp-chapter__watermark" aria-hidden="true">GCC</span>
+            <span v-if="chapter.featured" class="lp-chapter__watermark" aria-hidden="true">GC</span>
             <div class="lp-chapter__top">
               <span class="lp-chapter__no">{{ chapter.no }}</span>
               <span class="lp-chapter__line" />
@@ -177,7 +177,7 @@ const flow = [
           <span>NOTE</span>
           <p>
             This site is for mechanism research and product explanation. It is not investment advice,
-            a securities offering or a promise of return. GCC rules are governed by the on-chain contracts
+            a securities offering or a promise of return. GC rules are governed by the on-chain contracts
             and the full whitepaper; confirm local laws and your own risk capacity before participating.
           </p>
         </div>
@@ -192,7 +192,7 @@ const flow = [
           <strong>a destination written into governance before the money arrives</strong>.
         </p>
         <div class="lp-quote__by">
-          <span>GCC human community protocol</span>
+          <span>GC human community protocol</span>
           <span>Transparent rules · verifiable returns · local opportunity</span>
         </div>
       </div>

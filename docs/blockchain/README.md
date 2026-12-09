@@ -17,4 +17,9 @@ description: 区块链底层机制、共识算法与价值基础设施的研究�
     <h3>时间长河共识算法（TRC）落地版</h3>
     <p>抽签分权、焊接定史、信用担保、追偿平复：一条不靠多数投票的单父哈希链。</p>
   </a>
+  <a class="doc-card" href="/blockchain/gc/">
+    <span class="doc-card__tag">GC · CONTRIBUTION LEDGER</span>
+    <h3>GC 份额、股本与贡献点</h3>
+    <p>无结算币激活、按单价冲入股本、GC 分润账本，以及“转给社区资产、物不可再用”的贡献点规则。</p>
+  </a>
 </div>

@@ -194,6 +194,7 @@ const blockchainConfig = defineCollection({
       items: [
         { text: '总览', link: '/blockchain/' },
         { text: '时间长河共识算法（TRC 落地版）', link: '/blockchain/trc/' },
+        { text: 'GC 份额、股本与贡献点', link: '/blockchain/gc/' },
       ],
     },
   ],

@@ -32,12 +32,6 @@ export const zhNavbar = defineNavbarConfig([
     link: '/blockchain/',
     activeMatch: '^/blockchain/',
   },
-  {
-    text: '深度手册',
-    icon: 'icon-park-outline:book-one',
-    link: '/dev/tg-boot/',
-    activeMatch: '^/dev/',
-  },
 ])
 
 export const enNavbar = defineNavbarConfig([
@@ -65,11 +59,5 @@ export const enNavbar = defineNavbarConfig([
     icon: 'icon-park-outline:thinking-problem',
     link: '/en/blockchain/',
     activeMatch: '^/en/blockchain/',
-  },
-  {
-    text: 'Deep Manual',
-    icon: 'icon-park-outline:book-one',
-    link: '/en/dev/tg-boot/',
-    activeMatch: '^/en/dev/',
   },
 ])

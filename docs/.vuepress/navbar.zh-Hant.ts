@@ -26,10 +26,4 @@ export const zhHantNavbar = defineNavbarConfig([
     link: '/zh-Hant/blockchain/',
     activeMatch: '^/zh-Hant/blockchain/',
   },
-  {
-    text: '深度手冊',
-    icon: 'icon-park-outline:book-one',
-    link: '/zh-Hant/dev/tg-boot/',
-    activeMatch: '^/zh-Hant/dev/',
-  },
 ])

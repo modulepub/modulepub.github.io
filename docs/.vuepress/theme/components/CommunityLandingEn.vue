@@ -38,10 +38,10 @@ const chapters = [
   },
   {
     no: '06',
-    title: 'Community economy',
-    desc: 'The next opening is not another commission-taking super-platform, but projects de-monopolized, rules co-created and returns shared transparently — with legacy capital openly welcomed to build under the same public yardstick.',
-    meta: 'De-monopolization · Open to legacy capital · Transparent settlement',
-    link: '/en/community/community-economy/',
+    title: 'Consensus economy',
+    desc: 'The consensus economy stands for quantification, fairness and co-building: the next opening is not another commission-taking super-platform, but projects de-monopolized, rules co-created and returns shared transparently — with legacy capital openly welcomed to build under the same public yardstick.',
+    meta: 'Quantification · Fairness · Co-building',
+    link: '/en/community/consensus-economy/',
     wide: true,
   },
 ]
@@ -127,7 +127,7 @@ const flow = [
           </div>
           <p>
             The whitepaper provides the institutional skeleton. Star projects make it tangible.
-            The final four chapters answer how capital serves people, how wealth becomes public, how value itself is rebuilt, and how the community economy can move from monopoly to open co-creation.
+            The final four chapters answer how capital serves people, how wealth becomes public, how value itself is rebuilt, and how the consensus economy can move from monopoly to open co-creation.
           </p>
         </header>
 

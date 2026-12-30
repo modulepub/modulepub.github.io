@@ -62,7 +62,7 @@ const communitySidebar = [
       { text: '如何实现资本向善', link: '/community/capital-for-good/' },
       { text: '共创财富后转公益', link: '/community/wealth-to-public/' },
       { text: '重塑价值', link: '/community/value-reset/' },
-      { text: '社区经济新风口', link: '/community/community-economy/' },
+      { text: '共识经济新风口', link: '/community/consensus-economy/' },
     ],
   },
 ]
@@ -234,7 +234,7 @@ const enCommunityConfig = defineCollection({
       collapsed: false,
       items: [
         { text: 'General Consensus guide', link: '/en/community/guide/' },
-        { text: 'Community economy', link: '/en/community/community-economy/' },
+        { text: 'Consensus economy', link: '/en/community/consensus-economy/' },
       ],
     },
   ],

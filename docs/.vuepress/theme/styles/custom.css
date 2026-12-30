@@ -2033,6 +2033,14 @@ html[lang="en-US"] .vp-navbar-translations .button::after {
     rgba(10, 17, 22, 0.78);
 }
 
+.lp-chapter--wide {
+  grid-column: span 2;
+}
+
+.lp-chapter--wide > p {
+  max-width: 720px;
+}
+
 .lp-chapter--featured h3 {
   font-size: clamp(30px, 3.6vw, 45px);
 }
@@ -2518,6 +2526,10 @@ html[lang="en-US"] .vp-navbar-translations .button::after {
   .lp-chapter--featured {
     grid-column: span 1;
     min-height: 250px;
+  }
+
+  .lp-chapter--wide {
+    grid-column: span 1;
   }
 
   .lp-chapter--featured h3 {

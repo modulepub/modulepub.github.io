@@ -36,6 +36,14 @@ const chapters = [
     meta: '4 层价值 · 3 件短期基建',
     link: '/community/value-reset/',
   },
+  {
+    no: '06',
+    title: '社区经济新风口',
+    desc: '下一轮机会不是再建一个抽佣的超级平台，而是项目去垄断化、规则共创化、收益分配透明化，让真实贡献者获得回报。',
+    meta: '去垄断化 · 共识规则 · 透明结算',
+    link: '/community/community-economy/',
+    wide: true,
+  },
 ]
 
 const flow = [
@@ -113,11 +121,11 @@ const flow = [
       <div class="lp-shell">
         <header class="lp-section__head lp-section__head--split">
           <div>
-            <div class="lp-kicker lp-kicker--warm"><span />FIVE CHAPTERS</div>
+            <div class="lp-kicker lp-kicker--warm"><span />SIX CHAPTERS</div>
             <h2>先读规则，<br><em>再看人怎么把它活出来。</em></h2>
           </div>
           <p>
-            白皮书给出制度骨架，明星项目给出可触摸的样本，后三章回答资本如何向善、财富如何转公共、价值如何被重新定义。
+            白皮书给出制度骨架，明星项目给出可触摸的样本，后四章回答资本如何向善、财富如何转公共、价值如何被重新定义，以及社区经济如何从垄断走向共创。
           </p>
         </header>
 
@@ -127,7 +135,7 @@ const flow = [
             :key="chapter.link"
             :href="chapter.link"
             class="lp-chapter"
-            :class="{ 'lp-chapter--featured': chapter.featured }"
+            :class="{ 'lp-chapter--featured': chapter.featured, 'lp-chapter--wide': chapter.wide }"
           >
             <span v-if="chapter.featured" class="lp-chapter__watermark" aria-hidden="true">GC</span>
             <div class="lp-chapter__top">

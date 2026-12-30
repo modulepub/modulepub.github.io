@@ -62,6 +62,7 @@ const communitySidebar = [
       { text: '如何实现资本向善', link: '/community/capital-for-good/' },
       { text: '共创财富后转公益', link: '/community/wealth-to-public/' },
       { text: '重塑价值', link: '/community/value-reset/' },
+      { text: '社区经济新风口', link: '/community/community-economy/' },
     ],
   },
 ]

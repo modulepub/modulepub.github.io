@@ -36,6 +36,14 @@ const chapters = [
     meta: '4 layers · 3 short-term foundations',
     link: '/en/community/guide/#value-reset',
   },
+  {
+    no: '06',
+    title: 'Community economy',
+    desc: 'The next opening is not another commission-taking super-platform, but projects de-monopolized, rules co-created and returns shared transparently — with legacy capital openly welcomed to build under the same public yardstick.',
+    meta: 'De-monopolization · Open to legacy capital · Transparent settlement',
+    link: '/en/community/community-economy/',
+    wide: true,
+  },
 ]
 
 const flow = [
@@ -114,12 +122,12 @@ const flow = [
       <div class="lp-shell">
         <header class="lp-section__head lp-section__head--split">
           <div>
-            <div class="lp-kicker lp-kicker--warm"><span />FIVE CHAPTERS</div>
+            <div class="lp-kicker lp-kicker--warm"><span />SIX CHAPTERS</div>
             <h2>Read the rules first.<br><em>Then see how people bring them to life.</em></h2>
           </div>
           <p>
             The whitepaper provides the institutional skeleton. Star projects make it tangible.
-            The final chapters answer how capital serves people, how wealth becomes public, and how value itself is rebuilt.
+            The final four chapters answer how capital serves people, how wealth becomes public, how value itself is rebuilt, and how the community economy can move from monopoly to open co-creation.
           </p>
         </header>
 
@@ -129,7 +137,7 @@ const flow = [
             :key="chapter.link"
             :href="chapter.link"
             class="lp-chapter"
-            :class="{ 'lp-chapter--featured': chapter.featured }"
+            :class="{ 'lp-chapter--featured': chapter.featured, 'lp-chapter--wide': chapter.wide }"
           >
             <span v-if="chapter.featured" class="lp-chapter__watermark" aria-hidden="true">GC</span>
             <div class="lp-chapter__top">

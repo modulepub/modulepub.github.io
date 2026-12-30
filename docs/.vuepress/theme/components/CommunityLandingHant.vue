@@ -36,6 +36,14 @@ const chapters = [
     meta: '4 層價值 · 3 件短期基建',
     link: '/zh-Hant/community/value-reset/',
   },
+  {
+    no: '06',
+    title: '社區經濟新風口',
+    desc: '下一輪機會不是再建一個抽傭的超級平台，而是項目去壟斷化、規則共創化、收益分配透明化，並以公開的尺子接納舊資本共同建設。',
+    meta: '去壟斷化 · 開放接納舊資本 · 透明結算',
+    link: '/zh-Hant/community/community-economy/',
+    wide: true,
+  },
 ]
 
 const flow = [
@@ -113,11 +121,11 @@ const flow = [
       <div class="lp-shell">
         <header class="lp-section__head lp-section__head--split">
           <div>
-            <div class="lp-kicker lp-kicker--warm"><span />FIVE CHAPTERS</div>
+            <div class="lp-kicker lp-kicker--warm"><span />SIX CHAPTERS</div>
             <h2>先讀規則，<br><em>再看人怎麼把它活出來。</em></h2>
           </div>
           <p>
-            白皮書給出制度骨架，明星項目給出可觸摸的樣本，後三章回答資本如何向善、財富如何轉公共、價值如何被重新定義。
+            白皮書給出制度骨架，明星項目給出可觸摸的樣本，後四章回答資本如何向善、財富如何轉公共、價值如何被重新定義，以及社區經濟如何從壟斷走向共創。
           </p>
         </header>
 
@@ -127,7 +135,7 @@ const flow = [
             :key="chapter.link"
             :href="chapter.link"
             class="lp-chapter"
-            :class="{ 'lp-chapter--featured': chapter.featured }"
+            :class="{ 'lp-chapter--featured': chapter.featured, 'lp-chapter--wide': chapter.wide }"
           >
             <span v-if="chapter.featured" class="lp-chapter__watermark" aria-hidden="true">GC</span>
             <div class="lp-chapter__top">

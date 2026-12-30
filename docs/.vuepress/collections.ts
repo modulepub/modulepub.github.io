@@ -234,6 +234,7 @@ const enCommunityConfig = defineCollection({
       collapsed: false,
       items: [
         { text: 'General Consensus guide', link: '/en/community/guide/' },
+        { text: 'Community economy', link: '/en/community/community-economy/' },
       ],
     },
   ],

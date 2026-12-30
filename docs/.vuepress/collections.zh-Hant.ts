@@ -58,6 +58,7 @@ const communitySidebar = [
       { text: '如何實現資本向善', link: '/zh-Hant/community/capital-for-good/' },
       { text: '共創財富後轉公益', link: '/zh-Hant/community/wealth-to-public/' },
       { text: '重塑價值', link: '/zh-Hant/community/value-reset/' },
+      { text: '社區經濟新風口', link: '/zh-Hant/community/community-economy/' },
     ],
   },
 ]

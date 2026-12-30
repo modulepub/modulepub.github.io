@@ -13,6 +13,19 @@ description: "TRC 概念稿 v4：抽籤分權、焊接定史、信用擔保、�
 **邊界** 本文是共識機制設計，不構成投資建議或已上線系統承諾。
 :::
 
+## 節點資訊
+
+目前接入 1 個節點，打開 TRC 節點瀏覽器可查看實時鏈上狀態：
+
+<div class="doc-cards doc-cards--single">
+  <a class="doc-card" href="http://106.52.33.199:9120/pages/node/index" target="_blank" rel="noopener noreferrer">
+    <span class="doc-card__tag">NODE · 01 · TRC</span>
+    <h3>TRC 節點瀏覽器 ↗</h3>
+    <p>實時查看鏈高、區塊、交易、賬户、合約與狀態根。</p>
+    <p><code>http://106.52.33.199:9120/pages/node/index</code></p>
+  </a>
+</div>
+
 ## 第一部分　講解稿
 
 ### 0 它是什麼

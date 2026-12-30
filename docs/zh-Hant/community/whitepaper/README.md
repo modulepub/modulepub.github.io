@@ -89,6 +89,19 @@ GC（General Consensus Coin，通用共識幣）是運行在 TRON 上的 TRC20 �
 
 “機制定價只升不降”描述的是合約內的定價函數，不等於市場價格，也不等於持有人一定能夠以更高價格退出。流動性、項目運營與監管環境都可能影響實際結果。
 
+### 4.1 節點資訊
+
+目前接入 1 個節點，打開 TRC 節點瀏覽器可查看實時鏈上狀態：
+
+<div class="doc-cards doc-cards--single">
+  <a class="doc-card" href="http://106.52.33.199:9120/pages/node/index" target="_blank" rel="noopener noreferrer">
+    <span class="doc-card__tag">NODE · 01 · TRC</span>
+    <h3>TRC 節點瀏覽器 ↗</h3>
+    <p>實時查看鏈高、區塊、交易、賬户、合約與狀態根。</p>
+    <p><code>http://106.52.33.199:9120/pages/node/index</code></p>
+  </a>
+</div>
+
 ## 五、資金如何循環
 
 ```text

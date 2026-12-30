@@ -13,6 +13,19 @@ description: "TRC 概念稿 v4：抽签分权、焊接定史、信用担保、�
 **边界** 本文是共识机制设计，不构成投资建议或已上线系统承诺。
 :::
 
+## 节点信息
+
+目前接入 1 个节点，打开 TRC 节点浏览器可查看实时链上状态：
+
+<div class="doc-cards doc-cards--single">
+  <a class="doc-card" href="http://106.52.33.199:9120/pages/node/index" target="_blank" rel="noopener noreferrer">
+    <span class="doc-card__tag">NODE · 01 · TRC</span>
+    <h3>TRC 节点浏览器 ↗</h3>
+    <p>实时查看链高、区块、交易、账户、合约与状态根。</p>
+    <p><code>http://106.52.33.199:9120/pages/node/index</code></p>
+  </a>
+</div>
+
 ## 第一部分　讲解稿
 
 ### 0 它是什么

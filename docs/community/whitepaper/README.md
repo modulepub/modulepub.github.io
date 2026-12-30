@@ -89,6 +89,19 @@ GC（General Consensus Coin，通用共识币）是运行在 TRON 上的 TRC20 �
 
 “机制定价只升不降”描述的是合约内的定价函数，不等于市场价格，也不等于持有人一定能够以更高价格退出。流动性、项目运营与监管环境都可能影响实际结果。
 
+### 4.1 节点信息
+
+目前接入 1 个节点，打开 TRC 节点浏览器可查看实时链上状态：
+
+<div class="doc-cards doc-cards--single">
+  <a class="doc-card" href="http://106.52.33.199:9120/pages/node/index" target="_blank" rel="noopener noreferrer">
+    <span class="doc-card__tag">NODE · 01 · TRC</span>
+    <h3>TRC 节点浏览器 ↗</h3>
+    <p>实时查看链高、区块、交易、账户、合约与状态根。</p>
+    <p><code>http://106.52.33.199:9120/pages/node/index</code></p>
+  </a>
+</div>
+
 ## 五、资金如何循环
 
 ```text

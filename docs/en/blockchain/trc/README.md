@@ -12,6 +12,19 @@ This is an **English overview** of the TRC implementation draft (concept v4). Th
 source of truth. TRC v4 is a design draft under review, not a released network or an investment product.
 :::
 
+## Node information
+
+One node is currently connected. Open the TRC node explorer for live on-chain state:
+
+<div class="doc-cards doc-cards--single">
+  <a class="doc-card" href="http://106.52.33.199:9120/pages/node/index" target="_blank" rel="noopener noreferrer">
+    <span class="doc-card__tag">NODE · 01 · TRC</span>
+    <h3>TRC Node Explorer ↗</h3>
+    <p>Live chain height, blocks, transactions, accounts, contracts and state roots.</p>
+    <p><code>http://106.52.33.199:9120/pages/node/index</code></p>
+  </a>
+</div>
+
 ## What it is
 
 TRC is a single-parent hash chain. Each new ring is welded on by exactly one proposer.

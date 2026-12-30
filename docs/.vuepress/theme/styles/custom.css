@@ -724,6 +724,20 @@ html[lang="en-US"] .vp-navbar-translations .button::after {
   margin: 26px 0;
 }
 
+.doc-cards--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.vp-doc a.doc-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.vp-doc a.doc-card::after {
+  display: none !important;
+}
+
 .doc-grid-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

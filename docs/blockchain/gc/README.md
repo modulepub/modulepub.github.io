@@ -7,7 +7,7 @@
 | 文件 | 作用 |
 |---|---|
 | `contracts/GCShare.sol` | GC份额，固定总量 2 亿枚，6 位小数，TRC20，无增发 |
-| `contracts/GCExchange.sol` | 无结算币核心：GC库存、GC股本、单价、平台激活、股本入账 |
+| `contracts/GCExchange.sol` | GC库存、有符号总股本、单价、平台激活、股本入账、GC 兑出为 RMB |
 
 **GCUSDT 已删除**。本目录不再有 `GCUSDT.sol`，也没有 `GCProjectCatalog/GCDocument/GCLedger` 的旧全量合约；新部署只有 `GCShare + GCExchange` 两个合约。
 
@@ -19,7 +19,7 @@ function activate(address to, uint256 gcAmount) external onlyProxy {
     require(inventory >= gcAmount, "inventory");
     uint256 equity = (gcAmount * quote) / ONE;
     inventory -= gcAmount;
-    gcEquity += equity;
+    gcEquity += int256(equity);
     require(gcShare.transfer(to, gcAmount), "gc");
     _maybeRaiseQuote();
     emit Activated(to, gcAmount, equity);
@@ -30,25 +30,35 @@ function activate(address to, uint256 gcAmount) external onlyProxy {
 - 合约直接从 **GC 总库存**转出 `gcAmount` 给用户；
 - 同时 `gcEquity += gcAmount × quote`，即按当前单价冲入股本；
 - 全程没有 GCUSDT、USDT 或任何第三方币的链上转账；
-- `GCExchange` 不再有 `usdt` 字段、`deposit/redeem/onUsdtReceived/买卖/质押/分润` 等旧函数。
+- `GCExchange` 不再有 `usdt` 字段，也没有 `deposit` / `onUsdtReceived` / 买卖 / 质押 / 分润 等旧函数；当前对外函数是 `activate`、`contribute`、`mintRmb`、`redeem`。
 
 ### 单价增长策略
 
-`quote` 初始为 `1e6`（1 GC份额 = 1 元）。`_maybeRaiseQuote()`：
+`quote` 由构造函数传入，部署时传 `1e6`（1 GC份额 = 1 元）。`_maybeRaiseQuote()` 仅在 `outstandingGcc > 0` 且 `gcEquity > 0` 时计算：
 
 ```text
-backing = gcEquity * ONE / outstandingGcc
+backing = uint256(gcEquity) * ONE / outstandingGcc
 if backing > quote: quote = backing
 ```
 
 `outstandingGcc = TOTAL_SUPPLY - inventory`。平台激活时 `gcEquity` 与 `outstandingGcc` 同比例增加，不会凭空抬高单价；需要抬价时调 `contribute(equityAmount)`（仅 proxy，纯股本入账，不动库存、不转账任何币）。
+
+### 兑出
+
+`gcEquity` 为 `int256`，允许为负。持币用户先 `GCShare.approve(GCExchange, gcAmount)`，再调用 `GCExchange.redeem(gcAmount)`：
+
+- GC份额从用户转回交易所库存，`inventory += gcAmount`；
+- `rmbAmount = gcAmount * quote / 1e6`，`gcEquity -= int256(rmbAmount)`（不检查余额是否充足）；
+- 同一笔交易内调用现金账户 RMB 合约 `mint(msg.sender, rmbAmount)`；RMB 合约 owner 为 GCExchange，精度 6 位；
+- 平台仍可通过 `mintRmb(to, value)`（仅 proxy）发放 RMB。
 
 ### 部署
 
 - 节点：TRC v4.4，`http://127.0.0.1:8790`，`chain_id=7001`。
 - 部署脚本：`D:\workspace\trc\contracts\deploy_v4.py`。
 - 产物：`D:\workspace\trc\contracts\build\deployments-v4.json`。
-- 顺序：`GCShare` → `GCExchange(gc, founder)` → `GCShare.transfer(exchange, TOTAL)`。
+- 顺序：`GCShare` → `GCExchange(gc, founder, rmb, inventory, equity, quote)` → `GCShare.transfer(exchange, TOTAL)`。
+- 构造参数 `rmb` 为现金账户 RMB 合约（6 位小数），其 owner 须为 GCExchange；`mintRmb` 与 `redeem` 都调用它的 `mint`。
 - 不再部署 GCUSDT，不再调用 `setExchange`。
 
 当前开发部署：
